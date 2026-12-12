@@ -23,12 +23,10 @@
   "Projects": {
     "title": "Personal & Practice Projects",
     "items": {
-      "watch": {
-        "title": "VEERAA WATCH",
-        "description": "A responsive video streaming web app inspired by YouTube. Built using React JS, React Router, authentication, protected routes, and API integration with a clean UI.",
-        "link": "veerawt.ccbp.tech",
-        "username": "rahul",
-        "password": "rahul@2021"
+      "stonepulse": {
+        "title": "STONEPULSE REAL-ESTATE",
+        "description": "A multi-role full-stack real estate marketplace with dedicated Buyer, Seller, and Admin Panel portals for property discovery, listing management, and platform moderation. Built with React (Vite), Node.js, Express, MongoDB, Cloudinary, and Brevo using JWT role-based authentication.",
+        "link": "stonepulseestate.vercel.app"
       },
       "hrms_model": {
         "title": "HRMS Model App - Full Stack (Company Assignment)",
@@ -42,10 +40,10 @@
         "username": "rahul",
         "password": "rahul@2021"
       },
-      "assees": {
-        "title": "Veeraa-Assess Web App",
-        "description": "Assess App is a React-based assessment platform with JWT authentication and a built-in timer, providing a secure, responsive, and reliable environment for managing exams and protecting assessment data.",
-        "link": "veeraaedu.ccbp.tech",
+      "watch": {
+        "title": "VEERAA WATCH",
+        "description": "A responsive video streaming web app inspired by YouTube. Built using React JS, React Router, authentication, protected routes, and API integration with a clean UI.",
+        "link": "veerawt.ccbp.tech",
         "username": "rahul",
         "password": "rahul@2021"
       }
@@ -115,6 +113,11 @@
       { "name": "Next.js", "label": "Next.js", "icon": "/skills/next.png" },
       { "name": "Node.js", "label": "Node.js", "icon": "/skills/node.png" },
       { "name": "Express", "label": "Express", "icon": "/skills/express.png" },
+      {
+        "name": "Postgresql",
+        "label": "Postgresql",
+        "icon": "/skills/postgres.png"
+      },
       { "name": "MongoDB", "label": "MongoDB", "icon": "/skills/mongodb.png" },
       {
         "name": "Supabase",
@@ -123,7 +126,13 @@
       },
       { "name": "Vercel", "label": "Vercel", "icon": "/skills/vercel.png" },
       { "name": "Git", "label": "Git", "icon": "/skills/git.png" },
-      { "name": "Postman", "label": "Postman", "icon": "/skills/postman.png" }
+      { "name": "Postman", "label": "Postman", "icon": "/skills/postman.png" },
+      {
+        "name": "Cloudinary",
+        "label": "Cloudinary",
+        "icon": "/skills/cloudinary.png"
+      },
+      { "name": "Brevo", "label": "Bostman", "icon": "/skills/brevo.png" }
     ]
   },
   "Achievements": {
